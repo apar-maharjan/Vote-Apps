@@ -1,0 +1,2 @@
+# Vote-Apps
+Django Project
