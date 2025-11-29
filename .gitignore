@@ -1,0 +1,15 @@
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+
+# Virtual environments
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Django static files
+staticfiles/
